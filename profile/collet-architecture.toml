@@ -17,20 +17,24 @@ steel = "#3B7AA6"
 label = "**gauge**"
 note = "replaces `htop`\n/proc · cgroups v2 · PSI · groves"
 color = "brass"
+accent = "n"
 
 [box.seam]
 label = "**seam**"
 note = "replaces `hunk` & git diff pagers\nHistogram diff · split & unified TUI"
 color = "teal"
+accent = "n"
 
 [box.stride]
 label = "**stride**"
 note = "replaces `starship` · `atuin` · `flyline`\n<2 ms prompt · WAL · 0-fork ghost"
 color = "steel"
+accent = "n"
 
 [box.axis]
 label = "Shared Pure Axis · Tauten `effects = []` · `#![forbid(unsafe_code)]`"
 color = "steel"
+surface = "wash"
 heading = "sw"
 areas = """
 proc term diff tui index
@@ -63,10 +67,10 @@ color = "steel"
 
 [box.proofs]
 label = "**Lean 4 Laws & Differential Oracle**"
-note = "zero `sorry` · Rust-vs-Lean differential tests · Tauten schema & structure ratchets\nNot rewritten (borrowed giants): `ripgrep` · `eza` · `fd` · `jq` · `tmux` · `fastfetch` · POSIX coreutils"
+note = "zero `sorry` · Rust-vs-Lean differential tests · Tauten schema & structure ratchets · Not rewritten (borrowed giants): `ripgrep` · `eza` · `fd` · `jq` · `tmux` · `fastfetch` · POSIX coreutils"
 color = "brass"
+surface = "tint"
 align = "stretch"
-wrap = false
 
 [[edge]]
 from = "gauge"
