@@ -1,0 +1,94 @@
+[figure]
+title = "Collet · Tier 1 Instruments on One True Axis"
+subtitle = "Linux x86_64 & WSL2 · Design & formalization phase"
+alt = "Three Tier 1 terminal instruments—gauge replacing htop, seam replacing hunk, and stride replacing starship, atuin, and flyline—depend on a shared pure Rust axis of five crates verified by Lean 4 laws and Tauten boundaries."
+areas = """
+gauge   seam   stride
+axis    axis   axis
+proofs  proofs proofs
+"""
+
+[colors]
+brass = "#C47D1A"
+teal  = "#2E8A74"
+steel = "#3B7AA6"
+
+[box.gauge]
+label = "**gauge**"
+note = "replaces `htop`\n/proc · cgroups v2 · PSI · groves"
+color = "brass"
+
+[box.seam]
+label = "**seam**"
+note = "replaces `hunk` & git diff pagers\nHistogram diff · split & unified TUI"
+color = "teal"
+
+[box.stride]
+label = "**stride**"
+note = "replaces `starship` · `atuin` · `flyline`\n<2 ms prompt · WAL · 0-fork ghost"
+color = "steel"
+
+[box.axis]
+label = "Shared Pure Axis · Tauten `effects = []` · `#![forbid(unsafe_code)]`"
+color = "steel"
+heading = "sw"
+areas = """
+proc term diff tui index
+"""
+
+[box.proc]
+label = "`collet-proc`"
+note = "kernel & PSI"
+color = "brass"
+
+[box.term]
+label = "`collet-term`"
+note = "grapheme & ANSI"
+color = "slate"
+
+[box.diff]
+label = "`collet-diff`"
+note = "hunks & syntax"
+color = "teal"
+
+[box.tui]
+label = "`collet-tui`"
+note = "pure reducers"
+color = "slate"
+
+[box.index]
+label = "`collet-index`"
+note = "WAL & frecency"
+color = "steel"
+
+[box.proofs]
+label = "**Lean 4 Laws & Differential Oracle**"
+note = "zero `sorry` · Rust-vs-Lean differential tests · Tauten schema & structure ratchets\nNot rewritten (borrowed giants): `ripgrep` · `eza` · `fd` · `jq` · `tmux` · `fastfetch` · POSIX coreutils"
+color = "brass"
+align = "stretch"
+wrap = false
+
+[[edge]]
+from = "gauge"
+to = "proc"
+from_port = "s"
+to_port = "n"
+
+[[edge]]
+from = "seam"
+to = "diff"
+from_port = "s"
+to_port = "n"
+
+[[edge]]
+from = "stride"
+to = "index"
+from_port = "s"
+to_port = "n"
+
+[[edge]]
+from = "axis"
+to = "proofs"
+label = "verified by"
+style = "dashed"
+color = "brass"

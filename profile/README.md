@@ -13,9 +13,9 @@ We do not rewrite POSIX coreutils or world-class engines like `ripgrep`, `eza`, 
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="collet-architecture-dark.svg">
-    <img src="collet-architecture-light.svg" alt="Collet Tier 1 architecture: gauge (htop replacement), seam (hunk diff reviewer and pager replacement), and stride (starship, atuin, and flyline shell companion) sitting on one shared pure Rust core verified with Tauten and Lean 4.">
+    <source media="(prefers-color-scheme: dark)" srcset="collet-architecture.dark.svg">
+    <img src="collet-architecture.light.svg" alt="Collet Tier 1 architecture: gauge (htop replacement), seam (hunk diff reviewer and pager replacement), and stride (starship, atuin, and flyline shell companion) sitting on one shared pure Rust core verified with Tauten and Lean 4.">
   </picture>
 </p>
 
-<sub>Collet is in its design and formalization phase. Each Tier 1 instrument passes an explicit architecture, algorithm, and proof-obligation review before implementation begins in <a href="https://github.com/collet-dev/collet">collet-dev/collet</a>.</sub>
+<sub>Drawn with <a href="https://tympan-dev.github.io/">Tympan</a> from <a href="collet-architecture.toml">collet-architecture.toml</a> (0 errors, 0 warnings). Collet is in its design and formalization phase in <a href="https://github.com/collet-dev/collet">collet-dev/collet</a>.</sub>
